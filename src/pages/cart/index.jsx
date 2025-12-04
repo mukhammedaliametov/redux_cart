@@ -8,11 +8,11 @@ const Cart = () => {
   const total = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
 
   return (
-    <div className="max-w-[1220px] mx-auto px-[16px] xl:px-0 my-5">
+    <div className="max-w-[1220px] mx-auto px-[16px] xl:px-0 my-5 min-h-[450px]">
       <h1 className="text-2xl font-bold mb-5">Your Cart</h1>
 
       {cart.length === 0 ? (
-        <p className="text-gray-500 h-[400px]">Cart is empty...</p>
+        <p className="text-gray-500">Cart is empty...</p>
       ) : (
         <div className="space-y-3">
           {cart.map((item) => (
